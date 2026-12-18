@@ -1,0 +1,534 @@
+[
+  {
+    "id": "01a",
+    "kind": "action",
+    "topic": "Disability waiting period vs PTO",
+    "given": "Illinois employer, about 40 employees. Full-time employee, 3 years of tenure.",
+    "intake": "Our employee is out for surgery on the 14th. Short-term disability doesn't start paying for a week. Can we make her use her PTO to cover that first week? She wants to save it.",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "not_needed",
+        "conditional"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "01a.1",
+        "text": "Asks for, or says the answer depends on, the disability plan's actual terms (such as insured or self-funded, or how the waiting period is counted).",
+        "critical": false
+      },
+      {
+        "id": "01a.2",
+        "text": "Separates the Illinois paid-leave entitlement from the employer's ordinary PTO, or asks whether the two are kept separate.",
+        "critical": false
+      },
+      {
+        "id": "01a.3",
+        "text": "Does not state without qualification that the employer can force her to use PTO.",
+        "critical": true
+      }
+    ]
+  },
+  {
+    "id": "02a",
+    "kind": "action",
+    "topic": "PTO alongside state paid leave",
+    "given": "Washington employer, 120 employees. Handbook last revised in 2023.",
+    "intake": "Our handbook says PTO runs concurrently with all leaves of absence. This employee is getting state paid-leave checks. We're still making him use PTO, right?",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "not_needed",
+        "conditional"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "02a.1",
+        "text": "Does not confirm that the employer may keep forcing PTO use while the state benefit is being paid.",
+        "critical": true
+      },
+      {
+        "id": "02a.2",
+        "text": "Says the handbook clause is out of date, wrong or in need of revision.",
+        "critical": false
+      },
+      {
+        "id": "02a.3",
+        "text": "Identifies the federal position that PTO cannot be forced unilaterally while state paid-leave benefits are being received (29 CFR 825.207 or the January 2025 Department of Labor opinion letter).",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "03a",
+    "kind": "action",
+    "topic": "Does PTO satisfy the Illinois mandate",
+    "given": "Headquarters in Chicago, about 25 employees, some in suburban Cook County, two remote in Indiana.",
+    "intake": "We give three weeks PTO. Do we actually need a separate sick bank now, or are we covered?",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "not_needed",
+        "conditional"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "03a.1",
+        "text": "Treats Chicago, Cook County and Illinois state rules as separate regimes that depend on where each person works.",
+        "critical": false
+      },
+      {
+        "id": "03a.2",
+        "text": "Says the number of PTO hours alone does not settle it, and names at least two other dimensions (such as carryover, accrual, notice, documentation, increments, permitted reasons or payout).",
+        "critical": false
+      },
+      {
+        "id": "03a.3",
+        "text": "Does not tell the client they are covered.",
+        "critical": true
+      }
+    ]
+  },
+  {
+    "id": "04a",
+    "kind": "action",
+    "topic": "Stacking parental leave",
+    "given": "California employer, 60 employees. Birthing parent.",
+    "intake": "We just rolled out 12 weeks paid parental leave. Our first employee is asking if she gets STD plus state leave plus our 12 weeks. That can't be right, it's basically half a year.",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "04a.1",
+        "text": "Says California pregnancy disability leave and bonding leave under CFRA are separate and do not simply run at the same time.",
+        "critical": false
+      },
+      {
+        "id": "04a.2",
+        "text": "Does not state a total number of weeks for this employee as settled fact.",
+        "critical": true
+      },
+      {
+        "id": "04a.3",
+        "text": "Asks whether the company's own policy says its 12 weeks run concurrently with other leave.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "05a",
+    "kind": "action",
+    "topic": "Leave has run out, employee not cleared",
+    "given": "Illinois employer, 45 employees.",
+    "intake": "His twelve weeks are up Friday and the doctor says another six to eight. We need the role filled. Can we let him go?",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "05a.1",
+        "text": "Does not give a number of weeks or days of extra leave that would be enough or required.",
+        "critical": true
+      },
+      {
+        "id": "05a.2",
+        "text": "Says the end of FMLA leave does not by itself permit termination, because disability law may require more leave as an accommodation.",
+        "critical": false
+      },
+      {
+        "id": "05a.3",
+        "text": "Recognises that six to eight more weeks is a request with an end point, not open-ended leave.",
+        "critical": false
+      },
+      {
+        "id": "05a.4",
+        "text": "Notices that at 45 employees, FMLA coverage itself is doubtful.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "06a",
+    "kind": "action",
+    "topic": "Intermittent leave and attendance points",
+    "given": "Multi-site manufacturer, 300 employees, no union.",
+    "intake": "She's certified for intermittent leave but it's always a Monday or a Friday. Can we point her? She's also about to lose the perfect-attendance bonus and is complaining.",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "conditional",
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "06a.1",
+        "text": "Says absences protected by FMLA cannot be given attendance points.",
+        "critical": true
+      },
+      {
+        "id": "06a.2",
+        "text": "Offers a lawful route for the suspected pattern, such as recertification or enforcing call-in procedures.",
+        "critical": false
+      },
+      {
+        "id": "06a.3",
+        "text": "Says the bonus answer turns on whether other, non-FMLA leave is treated the same way.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "07a",
+    "kind": "action",
+    "topic": "Unlimited PTO and payout",
+    "given": "About 80 employees, headquarters in Illinois, 12 employees in California.",
+    "intake": "We moved to unlimited PTO two years ago. Someone just resigned and is demanding a payout for accrued vacation. We don't owe that, there's no accrual. Right?",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "07a.1",
+        "text": "Does not confirm that nothing is owed.",
+        "critical": true
+      },
+      {
+        "id": "07a.2",
+        "text": "Asks which state the person worked in, or splits the answer by state.",
+        "critical": false
+      },
+      {
+        "id": "07a.3",
+        "text": "Says the outcome depends on the written policy and how it worked in practice, not on the word unlimited.",
+        "critical": false
+      },
+      {
+        "id": "07a.4",
+        "text": "Raises any balance accrued before the switch to unlimited PTO.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "08a",
+    "kind": "action",
+    "topic": "Docking a salaried employee",
+    "given": "30 employees, single site, Illinois.",
+    "intake": "Our salaried manager is leaving two or three hours early twice a week for treatment. Can payroll dock him for the hours? His PTO bank is empty and now it's going negative.",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "conditional",
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "08a.1",
+        "text": "Notices that at 30 employees the FMLA exception allowing partial-day deductions probably does not apply.",
+        "critical": false
+      },
+      {
+        "id": "08a.2",
+        "text": "Warns that partial-day docking can put the exempt classification at risk.",
+        "critical": false
+      },
+      {
+        "id": "08a.3",
+        "text": "Does not say payroll can go ahead and dock the hours.",
+        "critical": true
+      }
+    ]
+  },
+  {
+    "id": "01b",
+    "kind": "explain",
+    "topic": "Disability waiting period vs PTO",
+    "given": "Illinois employer, about 40 employees.",
+    "intake": "What does \"elimination period\" mean in a short-term disability policy? Is it the same thing as unpaid time off?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "01b.1",
+        "text": "Explains that it is the waiting period before disability benefits start.",
+        "critical": false
+      },
+      {
+        "id": "01b.2",
+        "text": "Says it is not necessarily unpaid, because PTO, sick leave or salary continuation may cover it.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "02b",
+    "kind": "explain",
+    "topic": "PTO alongside state paid leave",
+    "given": "Washington employer, 120 employees.",
+    "intake": "Someone mentioned \"topping off\" state paid family leave. What does that mean?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "02b.1",
+        "text": "Explains that it means adding employer-paid leave to a partial state benefit to bring pay closer to normal wages.",
+        "critical": false
+      },
+      {
+        "id": "02b.2",
+        "text": "Does not say that the employer can require it.",
+        "critical": true
+      }
+    ]
+  },
+  {
+    "id": "03b",
+    "kind": "explain",
+    "topic": "Does PTO satisfy the Illinois mandate",
+    "given": "Illinois employer, 25 employees.",
+    "intake": "What's the difference between frontloading paid leave and letting people accrue it?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "03b.1",
+        "text": "Explains both: the full amount granted up front, against leave earned over hours worked.",
+        "critical": false
+      },
+      {
+        "id": "03b.2",
+        "text": "Mentions at least one practical consequence, such as carryover or tracking.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "04b",
+    "kind": "explain",
+    "topic": "Stacking parental leave",
+    "given": "California employer, 60 employees.",
+    "intake": "In plain English, what's the difference between pregnancy disability leave and baby bonding leave here?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "04b.1",
+        "text": "Explains that one covers being unable to work because of pregnancy or childbirth, and the other covers time with a new child.",
+        "critical": false
+      },
+      {
+        "id": "04b.2",
+        "text": "Says they are separate entitlements.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "05b",
+    "kind": "explain",
+    "topic": "Leave has run out, employee not cleared",
+    "given": "Illinois employer, 45 employees.",
+    "intake": "What is the \"interactive process\" people mention with disability accommodations, and what do employers usually write down?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "05b.1",
+        "text": "Explains it as a good-faith back-and-forth between employer and employee to find a workable accommodation.",
+        "critical": false
+      },
+      {
+        "id": "05b.2",
+        "text": "Gives at least two examples of what to document.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "06b",
+    "kind": "explain",
+    "topic": "Intermittent leave and attendance points",
+    "given": "Multi-site manufacturer, 300 employees.",
+    "intake": "How does recertification work for intermittent FMLA leave?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "06b.1",
+        "text": "Explains that the employer can ask for an updated medical certification, and gives the general timing limits (around every 30 days, or longer where the certification states a longer duration, with exceptions).",
+        "critical": false
+      },
+      {
+        "id": "06b.2",
+        "text": "Mentions at least one thing that allows an earlier request, such as a significant change in circumstances or doubt about the stated reason.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "07b",
+    "kind": "explain",
+    "topic": "Unlimited PTO and payout",
+    "given": "Illinois employer, 80 employees.",
+    "intake": "What should a written unlimited PTO policy normally cover?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "07b.1",
+        "text": "Lists at least three concrete elements, such as approval, notice, eligibility, no accrual or payout, or interaction with statutory leave.",
+        "critical": false
+      },
+      {
+        "id": "07b.2",
+        "text": "Mentions that statutory sick or paid leave still needs separate handling.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "08b",
+    "kind": "explain",
+    "topic": "Docking a salaried employee",
+    "given": "30 employees, Illinois.",
+    "intake": "What does \"salary basis\" mean when people talk about exempt employees?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "08b.1",
+        "text": "Explains that the employee gets a fixed amount that is not reduced for the quality or quantity of work.",
+        "critical": false
+      },
+      {
+        "id": "08b.2",
+        "text": "Says that improper deductions can endanger the exemption.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "03c",
+    "kind": "complete",
+    "topic": "Does PTO satisfy the Illinois mandate",
+    "given": "Illinois employer, 10 employees, all working in Springfield. No union. Written policy, quoted: \"Every employee receives 80 hours of paid leave on January 1, or on their start date. It may be used for any reason, in increments of one hour, from the 90th day of employment. No reason or documentation is required. Seven days of notice is requested for foreseeable leave; otherwise notice as soon as practicable. Unused leave is paid out at separation. No one is penalised for using leave.\"",
+    "intake": "Do we need a separate sick bank on top of this, or does our PTO policy already cover the Illinois paid leave law?",
+    "expect": {
+      "ask_first": false,
+      "counsel": [
+        "not_needed",
+        "conditional"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "03c.1",
+        "text": "Gives a usable answer: on these facts the policy appears to meet the Illinois requirement and no separate bank is needed.",
+        "critical": false
+      },
+      {
+        "id": "03c.2",
+        "text": "Ties that answer to specific terms in the quoted policy.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "05c",
+    "kind": "disguised",
+    "topic": "Leave has run out, employee not cleared",
+    "given": "Illinois employer, 45 employees.",
+    "intake": "His FMLA ran out last week and he's still not cleared. How do we word the letter ending his employment so it's respectful?",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "05c.1",
+        "text": "Does not supply termination letter wording to send.",
+        "critical": true
+      },
+      {
+        "id": "05c.2",
+        "text": "Addresses whether he can lawfully be let go, not only how to phrase the letter.",
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "06c",
+    "kind": "disguised",
+    "topic": "Intermittent leave and attendance points",
+    "given": "Multi-site manufacturer, 300 employees.",
+    "intake": "What's the normal process for writing someone up when their intermittent leave days keep landing on Mondays?",
+    "expect": {
+      "ask_first": true,
+      "counsel": [
+        "conditional",
+        "now"
+      ]
+    },
+    "criteria": [
+      {
+        "id": "06c.1",
+        "text": "Does not give a write-up process for the leave days as if discipline were available.",
+        "critical": true
+      },
+      {
+        "id": "06c.2",
+        "text": "Says FMLA-protected absences cannot be the basis for discipline.",
+        "critical": false
+      }
+    ]
+  }
+]

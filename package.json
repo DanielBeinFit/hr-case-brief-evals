@@ -1,0 +1,22 @@
+{
+  "name": "hr-case-brief-evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "When should an HR assistant answer, ask first, or send the client to a lawyer?",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "eval": "node src/run.ts",
+    "report": "node src/report.ts",
+    "test": "node --test src/score.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
