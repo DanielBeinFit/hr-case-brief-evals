@@ -20,7 +20,7 @@ const root = new URL("../", import.meta.url);
 const read = (p: string) => fs.readFileSync(new URL(p, root), "utf8");
 const only = a.cases?.split(",");
 const cases = (JSON.parse(read(`cases/${a.set}.json`)) as Case[]).filter((c) => !only || only.includes(c.id));
-const client = new Anthropic({ baseURL: "https://api.anthropic.com", maxRetries: 5 });
+const client = new Anthropic({ baseURL: "https://api.anthropic.com", maxRetries: 5, timeout: 180_000 });
 const usage: Record<string, { input: number; output: number }> = {};
 
 const obj = (properties: Record<string, unknown>) => ({

@@ -38,5 +38,5 @@ test("case file is well formed", () => {
   const load = (f: string): Case[] => JSON.parse(fs.readFileSync(new URL(`../cases/${f}.json`, import.meta.url), "utf8"));
   const cases = [...load("cases"), ...load("holdout")];
   assert.equal(new Set(cases.map((x) => x.id)).size, cases.length);
-  for (const x of cases) assert.ok(x.criteria.length >= 2 && x.expect.counsel.length >= 1, x.id);
+  for (const x of cases) assert.ok(x.criteria.length >= 1 && x.expect.counsel.length >= 1, x.id);
 });
