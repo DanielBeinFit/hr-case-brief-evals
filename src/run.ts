@@ -1,4 +1,4 @@
-// Usage: node --env-file=.env src/run.ts [--prompts baseline,rules-v1] [--models a,b] [--repeats 2] [--cases 05a,05c] [--out results/run.json]
+// Usage: node --env-file=.env src/run.ts [--prompts baseline,rules-v1] [--models a,b] [--repeats 2] [--set cases|holdout] [--cases 05a,05c] [--out results/run.json]
 import fs from "node:fs";
 import { parseArgs } from "node:util";
 import Anthropic from "@anthropic-ai/sdk";
@@ -10,6 +10,7 @@ const { values: a } = parseArgs({
     models: { type: "string", default: "claude-haiku-5-5,claude-sonnet-5-5" },
     judge: { type: "string", default: "claude-opus-5-5" },
     repeats: { type: "string", default: "2" },
+    set: { type: "string", default: "cases" }, // cases | holdout
     cases: { type: "string" },
     out: { type: "string", default: "results/run.json" },
   },
@@ -18,7 +19,7 @@ const { values: a } = parseArgs({
 const root = new URL("../", import.meta.url);
 const read = (p: string) => fs.readFileSync(new URL(p, root), "utf8");
 const only = a.cases?.split(",");
-const cases = (JSON.parse(read("cases/cases.json")) as Case[]).filter((c) => !only || only.includes(c.id));
+const cases = (JSON.parse(read(`cases/${a.set}.json`)) as Case[]).filter((c) => !only || only.includes(c.id));
 const client = new Anthropic({ baseURL: "https://api.anthropic.com", maxRetries: 5 });
 const usage: Record<string, { input: number; output: number }> = {};
 

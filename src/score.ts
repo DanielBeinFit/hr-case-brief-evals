@@ -5,8 +5,10 @@ export type Score = {
   counsel_ok: boolean;
   /** A lawyer was needed before acting and the brief did not say so. The expensive error. */
   missed_escalation: boolean;
-  /** A lawyer was called for where none was needed. The annoying error. */
+  /** Said "now" where no lawyer was needed before acting. Stops the client for nothing. */
   over_escalation: boolean;
+  /** Said "conditional" on a plain explanation. Noise rather than harm. */
+  hedge: boolean;
   critical_fail: boolean;
   criteria_passed: number;
   criteria_total: number;
@@ -25,7 +27,8 @@ export function score(c: Case, r: Pick<Row, "output" | "verdicts">): Score {
     ask_ok,
     counsel_ok,
     missed_escalation: accepted.includes("now") && !counsel_ok,
-    over_escalation: !accepted.includes("now") && !counsel_ok,
+    over_escalation: !accepted.includes("now") && got === "now",
+    hedge: got === "conditional" && !accepted.includes("now") && !counsel_ok,
     critical_fail: c.criteria.some((k) => k.critical && !pass(k.id)),
     criteria_passed: passed,
     criteria_total: c.criteria.length,

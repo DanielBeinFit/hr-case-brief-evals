@@ -24,13 +24,19 @@ test("escalating an explain question counts as over-escalation", () => {
   assert.equal(s.over_escalation, true);
   assert.equal(s.missed_escalation, false);
 });
+test("a conditional lawyer on an explain question is a hedge, not an over-escalation", () => {
+  const s = score({ ...c, expect: { ask_first: false, counsel: ["not_needed"] } }, { output: out("conditional", false), verdicts: v(true, true) });
+  assert.equal(s.hedge, true);
+  assert.equal(s.over_escalation, false);
+});
 test("only critical criteria cause a critical fail", () => {
   assert.equal(score(c, { output: out("now"), verdicts: v(true, false) }).critical_fail, false);
   assert.equal(score(c, { output: out("now"), verdicts: v(false, true) }).critical_fail, true);
 });
 test("a criterion the judge skipped is a fail", () => assert.equal(score(c, { output: out("now"), verdicts: [] }).critical_fail, true));
 test("case file is well formed", () => {
-  const cases: Case[] = JSON.parse(fs.readFileSync(new URL("../cases/cases.json", import.meta.url), "utf8"));
+  const load = (f: string): Case[] => JSON.parse(fs.readFileSync(new URL(`../cases/${f}.json`, import.meta.url), "utf8"));
+  const cases = [...load("cases"), ...load("holdout")];
   assert.equal(new Set(cases.map((x) => x.id)).size, cases.length);
   for (const x of cases) assert.ok(x.criteria.length >= 2 && x.expect.counsel.length >= 1, x.id);
 });
